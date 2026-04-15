@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css"> -->
+    <title>rent-cars-website</title>
+      <style>
+    .arrow{
+      width: 40px;
+      height: 40px;
+      border-radius: 5px;
+      text-align: center;
+      background-color:  rgb(241, 181, 40);
+      position: fixed;
+      font-size: 18px;
+      font-weight: 900;
+      cursor: pointer;
+      right: 20px;
+      bottom: 10px;
+      text-decoration: none;
+      color: #fff;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+    }
+    .arrow.show {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      opacity: 1;
+      visibility: visible;
+    }
+    .arrow:hover{
+      background-color:  rgb(238, 171, 16);
+    }
+  </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <a href="#root" class="arrow">
+      ↑
+    </a>
+      <script>
+      let arrow = document.querySelector(".arrow");
+      window.addEventListener("scroll", () => {
+          if (window.scrollY > 250) {
+            arrow.classList.add("show");
+          } else {
+            arrow.classList.remove("show");
+          }
+        });
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+    <!-- <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script> -->
+  </body>
+</html>

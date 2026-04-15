@@ -1,0 +1,164 @@
+{
+    "Home": "Home",
+    "Brands": "Brands",
+    "Cars": "Cars",
+    "Services": "Services",
+    "Contact": "Contact",
+    "Contact Us": "Contact Us ",
+    "hero_title": {
+        "heading": "Your Trusted Car Rental in Oman",
+        "paragraph": "Discover a wide selection of high-quality cars available for rent in Oman. Whether you need a vehicle for business, travel, or leisure, we offer the best options to match your  needs — with comfort, style, and reliability guaranteed.",
+        "rent_button": "Rent your car",
+        "call_button": "Call Us now"
+    },
+    "brands": "Explore Our Premium Brands",
+    "brand2018": "2018",
+    "brand2019": "2019",
+    "brand2023": "2023",
+    "brand2024": "2024",
+    "brand2025": "2025",
+    "how_it_works": {
+        "title": "How It Works",
+        "steps": {
+            "step1": {
+                "title": "Choose Your Car",
+                "text": "Pick the car that fits your style and needs."
+            },
+            "step2": {
+                "title": "Book Easily",
+                "text": "Select your dates and confirm your booking online."
+            },
+            "step3": {
+                "title": "Pick Up & Drive",
+                "text": "Get your car and enjoy the ride across Oman."
+            }
+        }
+    },
+    "services": {
+        "title": "Our Services",
+        "items": {
+            "service1": "Daily & Weekly Car Rental",
+            "service2": "Long-Term Leasing",
+            "service3": "Car Delivery & Pickup Service",
+            "service4": "24/7 Roadside Assistance"
+        }
+    },
+    "about_oman": {
+        "title": "Drive With Us — Right Here in Oman!",
+        "description": "Discover your next ride with us in Oman. We’re easy to find, always nearby, and ready to help you hit the road with comfort and confidence."
+    },
+    "faq": {
+        "title": "Frequently Asked Questions.",
+        "questions": [
+            {
+                "q": "1. What documents do I need to rent a car?",
+                "a": "You need a valid driving license, a national ID or passport, and a refundable security deposit."
+            },
+            {
+                "q": "2. Can I rent a car without a credit card?",
+                "a": "Yes, you can pay in cash or by debit card at our office in Salalah."
+            },
+            {
+                "q": "3. Is delivery or pickup service available?",
+                "a": "Yes, we offer car delivery and pickup anywhere in Salalah for your convenience."
+            }
+        ]
+    },
+    "footer": {
+        "social_text": "Get connected with us on social networks:",
+        "about_title": "Al-Janahi Office",
+        "about_text": "We provide reliable and affordable car rental services across Oman, ensuring comfort, safety, and a smooth driving experience for every customer.",
+        "links_title": "Useful links",
+            "links": {
+            "pricing": "Pricing",
+            "settings": "Settings",
+            "help": "Help"
+            },
+        "contact_title": "Contact",
+            "contact": {
+            "address": "Al Nahda Street, Salalah, Oman",
+            "email": "info@example.com",
+            "phone": "+968 9246 3158"
+            },
+        "copyright": "© 2025 Al-Janahi Car Rental Office"
+    },
+        "top_cars": {
+        "title": "Our Top Rated Cars",
+        "cars": [
+        {
+            "model": "2018",
+            "name": "Nissan Altima",
+            "price": "10 (OMR)",
+            "unit": "/day",
+            "details": {
+            "speed": "20k",
+            "gear": "Auto",
+            "fuel": "Gasoline"
+            }
+        },
+        {
+            "model": "2025",
+            "name": "MG5",
+            "price": "12 (OMR)",
+            "unit": "/day",
+            "details": {
+            "speed": "20k",
+            "gear": "Auto",
+            "fuel": "Gasoline"
+            }
+        },
+        {
+            "model": "2023",
+            "name": "Honda",
+            "price": "11 (OMR)",
+            "unit": "/day",
+            "details": {
+            "speed": "20k",
+            "gear": "Auto",
+            "fuel": "Gasoline"
+            }
+        },
+        {
+            "model": "2019",
+            "name": "KIA Sorento",
+            "price": "9 (OMR)",
+            "unit": "/day",
+            "details": {
+            "speed": "20k",
+            "gear": "Auto",
+            "fuel": "Gasoline"
+            }
+        },
+        {
+            "model": "2024",
+            "name": "Changan Eado Plus",
+            "price": "11 (OMR)",
+            "unit": "/day",
+            "details": {
+            "speed": "20k",
+            "gear": "Auto",
+            "fuel": "Gasoline"
+            }
+        }
+        ],
+        "button": "Rent Now"
+    },
+    "contact": {
+        "subtitle": "We are here to help you",
+        "title": "Get In Touch With Us",
+        "info": {
+        "email": "info@example.com",
+        "phone": "+968 9246 3158",
+        "address": "Al Nahda Street, Salalah, Oman"
+        },
+        "form": {
+        "name_label": "Name",
+        "name_placeholder": "Your name",
+        "email_label": "Email address",
+        "email_placeholder": "name@example.com",
+        "message_label": "Message",
+        "message_placeholder": "Write your message here...",
+        "button": "Send"
+        }
+    }
+}
